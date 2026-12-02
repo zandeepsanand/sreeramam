@@ -194,7 +194,7 @@ export const LUXURY_VILLAS: VillaData[] = [
     description: "Welcome to Sreeramam, an exceptional heritage retreat offering bespoke flexibility from 2 BHK to a grand 5 BHK estate in Thiruvananthapuram. Built with traditional Kerala elegance and luxurious modern touches, Sreeramam provides serene verandas, premium air-conditioned suites, high-speed Wi-Fi, fully equipped kitchen, and lush surroundings. Available in 5 BHK (₹15,000/night), 4 BHK (₹12,000/night), 3 BHK (₹9,000/night), and 2 BHK (₹6,500/night) configurations.",
     featuredImage: "/images/sreeramam5bhk/sree1.jpeg",
     galleryImages: SREERAMAM_ALL_IMAGES,
-    icalUrl: "https://www.airbnb.co.in/calendar/ical/1281872170914882245.ics?t=c5f706c5884249be9311bb50c1beef53",
+    icalUrl: "https://www.airbnb.com/calendar/ical/1808143033662695843.ics?t=b0106d0f91e843daa4bad2be5eca5a31&locale=en-GB",
     highlights: [
       "Customizable configurations: 5 BHK (₹15,000), 4 BHK (₹12,000), 3 BHK (₹9,000), 2 BHK (₹6,500)",
       "Traditional Kerala architecture with high wood-paneled ceilings & serene verandas",

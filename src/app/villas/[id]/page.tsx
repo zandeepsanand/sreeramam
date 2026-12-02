@@ -78,7 +78,7 @@ export default async function VillaDetailPage({
         name: backendVilla.name || fallback.name,
         tagline: fallback.tagline,
         location: "Thiruvananthapuram, Kerala",
-        pricePerNight: backendVilla.price_per_night ? parseFloat(backendVilla.price_per_night) : fallback.pricePerNight,
+        pricePerNight: fallback.id === "5" ? fallback.pricePerNight : (backendVilla.price_per_night ? parseFloat(backendVilla.price_per_night) : fallback.pricePerNight),
         rating: fallback.rating,
         reviewsCount: fallback.reviewsCount,
         maxGuests: backendVilla.max_guests || fallback.maxGuests,
@@ -91,7 +91,7 @@ export default async function VillaDetailPage({
           backendVilla.featured_image || fallback.galleryImages[0],
           ...fallback.galleryImages.slice(1)
         ],
-        icalUrl: backendVilla.ical_url || fallback.icalUrl,
+        icalUrl: fallback.id === "5" ? fallback.icalUrl : (backendVilla.ical_url || fallback.icalUrl),
         highlights: fallback.highlights,
         amenities: fallback.amenities,
         bhkTiers: fallback.bhkTiers,
