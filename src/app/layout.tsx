@@ -13,8 +13,8 @@ const siteUrl =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Devapadmam Heritage Stay | Luxury Villas in Trivandrum",
-  description: "Experience the cinematic allure of a bygone era. A sanctuary of heritage and timeless luxury in Kerala.",
+  title: "Sreeramam Heritage Stay | Luxury Villas in Trivandrum",
+  description: "Experience Sreeramam Heritage Stay (5 BHK, 4 BHK, 3 BHK & 2 BHK) and curated royal heritage villas in Thiruvananthapuram, Kerala. Book direct for 0% platform fees.",
   verification: {
     google: "googledb4b5371a40aa379",
   },

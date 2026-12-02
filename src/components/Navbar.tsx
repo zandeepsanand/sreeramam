@@ -87,10 +87,10 @@ export function Navbar() {
             {/* Left: Logo */}
             <Link href="/" className="flex items-center gap-2.5 group cursor-pointer shrink-0">
               <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-amber-500 flex items-center justify-center text-white font-serif font-bold text-lg sm:text-xl shadow-md group-hover:scale-105 transition-transform duration-300">
-                D
+                S
               </div>
               <span className="hidden sm:block font-sans text-xl sm:text-2xl font-black tracking-tight text-amber-500 uppercase transition-colors">
-                DEVAPADMAM
+                SREERAMAM
               </span>
             </Link>
 
@@ -122,7 +122,7 @@ export function Navbar() {
               </Link>
               
               <a
-                href="https://wa.me/918606783324?text=Hello!%20I'd%20like%20to%20enquire%20about%20Devapadmam%20Heritage%20Stay."
+                href="https://wa.me/918606783324?text=Hello!%20I'd%20like%20to%20enquire%20about%20Sreeramam%20Heritage%20Stay."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hidden sm:flex items-center justify-center px-5 py-2.5 bg-amber-500 hover:bg-amber-600 text-white rounded-xl text-sm font-semibold shadow-sm hover:shadow transition-all"
@@ -147,7 +147,7 @@ export function Navbar() {
                   />
                   <div className="absolute right-0 top-full mt-3 w-72 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 shadow-2xl p-2 z-50 animate-in fade-in-0 zoom-in-95">
                     <div className="px-3 py-2 border-b border-zinc-100 dark:border-zinc-800 mb-1">
-                      <div className="text-[10px] uppercase font-bold text-zinc-400 tracking-wider">Devapadmam Concierge</div>
+                      <div className="text-[10px] uppercase font-bold text-zinc-400 tracking-wider">Sreeramam Concierge</div>
                       <div className="text-xs font-semibold text-zinc-800 dark:text-zinc-200">Direct Guest Services</div>
                     </div>
                     
@@ -156,7 +156,7 @@ export function Navbar() {
                       onClick={() => setMobileMenuOpen(false)}
                       className="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-zinc-100 dark:hover:bg-zinc-800 text-xs font-semibold text-zinc-800 dark:text-zinc-200 transition"
                     >
-                      <span>Explore 3 Heritage Properties</span>
+                      <span>Explore 5 Heritage Properties</span>
                     </Link>
 
                     <Link
@@ -178,7 +178,7 @@ export function Navbar() {
                     </button>
 
                     <a
-                      href="https://wa.me/918606783324?text=Hello!%20I'd%20like%20to%20enquire%20about%20Devapadmam%20Heritage%20Stay."
+                      href="https://wa.me/918606783324?text=Hello!%20I'd%20like%20to%20enquire%20about%20Sreeramam%20Heritage%20Stay."
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => setMobileMenuOpen(false)}
@@ -213,7 +213,7 @@ export function Navbar() {
             {/* Modal Header */}
             <div className="flex items-center justify-between border-b border-zinc-100 dark:border-zinc-800 pb-4">
               <div>
-                <h3 className="font-serif text-2xl font-bold text-zinc-900 dark:text-white">Search Devapadmam Stays</h3>
+                <h3 className="font-serif text-2xl font-bold text-zinc-900 dark:text-white">Search Sreeramam Stays</h3>
                 <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">Direct rates with zero platform commissions</p>
               </div>
               
@@ -240,9 +240,13 @@ export function Navbar() {
                   className="w-full p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-sm font-semibold text-zinc-900 dark:text-white focus:ring-2 focus:ring-rose-500 focus:outline-none transition cursor-pointer"
                 >
                   <option value="all">All Heritage Properties (Explore Collection)</option>
+                  <option value="sreeramam-5bhk">Sreeramam Heritage Stay (5 BHK Premium • Up to 14 Guests) — ₹15,000/night</option>
+                  <option value="sreeramam-4bhk">Sreeramam Heritage Stay (4 BHK • Up to 11 Guests) — ₹12,000/night</option>
+                  <option value="sreeramam-3bhk">Sreeramam Heritage Stay (3 BHK • Up to 8 Guests) — ₹9,000/night</option>
+                  <option value="sreeramam-2bhk">Sreeramam Heritage Stay (2 BHK • Up to 5 Guests) — ₹6,500/night</option>
                   <option value="6bhk">Devapadmam Grand Mansion (6 BHK • Up to 16 Guests) — ₹25,000/night</option>
-                  <option value="3bhk">Devapadmam First Floor Stay (3 BHK • Up to 8 Guests) — ₹8,500/night</option>
-                  <option value="minnaaram">Devapadmam Minnaaram Cottage (Heritage Suite • Up to 4 Guests) — ₹5,500/night</option>
+                  <option value="3bhk">Devapadmam First Floor Stay (3 BHK • Up to 10 Guests) — ₹8,500/night</option>
+                  <option value="minnaaram">Devapadmam Minnaaram Cottage (2 BHK • Up to 5 Guests) — ₹7,500/night</option>
                   <option value="naarayaneeyam">Devapadmam Naarayaneeyam (Luxury 2 BHK • Lulu Mall) — ₹3,000/night</option>
                 </select>
               </div>

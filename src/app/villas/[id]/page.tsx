@@ -166,7 +166,7 @@ export default async function VillaDetailPage({
             <div className="pb-8 border-b border-border/80 flex items-center justify-between gap-4">
               <div>
                 <h2 className="font-serif text-2xl font-bold text-foreground">
-                  Hosted by Devapadmam Heritage Stay
+                  Hosted by {villa.name.toLowerCase().includes("sreeramam") ? "Sreeramam Heritage Stay" : "Devapadmam Heritage Stay"}
                 </h2>
                 <div className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground font-medium pt-1">
                   <span>Up to {villa.maxGuests} Guests</span>

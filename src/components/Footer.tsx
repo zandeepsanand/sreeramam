@@ -13,10 +13,10 @@ export function Footer() {
           <div className="space-y-4">
             <div className="flex items-center gap-2.5">
               <div className="w-9 h-9 rounded-full gold-gradient-bg flex items-center justify-center text-white font-serif font-bold text-lg">
-                D
+                S
               </div>
               <span className="font-serif text-2xl font-bold tracking-tight text-white">
-                DEVAPADMAM
+                SREERAMAM
               </span>
             </div>
             
@@ -43,8 +43,8 @@ export function Footer() {
             <ul className="space-y-2.5 text-xs text-white/70 font-medium">
               <li>
                 <Link href="/villas/5" className="hover:text-white transition flex justify-between">
-                  <span>Sreeramam Heritage Stay</span>
-                  <span className="text-amber-300/80">From ₹6,500</span>
+                  <span>Sreeramam Heritage Stay (2–5 BHK)</span>
+                  <span className="text-amber-300/80">₹6,500 – ₹15,000</span>
                 </Link>
               </li>
               <li>
@@ -95,7 +95,7 @@ export function Footer() {
             <div className="space-y-3 text-xs text-white/70">
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-amber-300 shrink-0 mt-0.5" />
-                <span>Devapadmam, Near Lulu Mall, Thiruvananthapuram, Kerala, India</span>
+                <span>Sreeramam & Devapadmam, Near Lulu Mall, Thiruvananthapuram, Kerala, India</span>
               </div>
               <div className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-amber-300 shrink-0" />
@@ -107,7 +107,7 @@ export function Footer() {
               </div>
               <div className="pt-1">
                 <a
-                  href="https://wa.me/918606783324?text=Hello!%20I'd%20like%20to%20enquire%20about%20Devapadmam%20Heritage%20Stay."
+                  href="https://wa.me/918606783324?text=Hello!%20I'd%20like%20to%20enquire%20about%20Sreeramam%20Heritage%20Stay."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white font-medium transition text-xs"
@@ -123,7 +123,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
           <div>
-            © {new Date().getFullYear()} Devapadmam Heritage Stay. All rights reserved.
+            © {new Date().getFullYear()} Sreeramam Heritage Stay. All rights reserved.
           </div>
 
           <div className="flex items-center gap-6">

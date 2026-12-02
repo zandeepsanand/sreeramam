@@ -24,13 +24,16 @@ export function OfferShowcaseSection() {
   ];
 
   const VILLA_NAMES = [
-    "Sreeramam 5bhk",
-    "Devapadmam 6bhk",
-    "Devapadmam 3bhk",
-    "Minnaram 2bhk",
-    "Naarayaneeyam 2bhk"
+    "Sreeramam 5 BHK",
+    "Sreeramam 4 BHK",
+    "Sreeramam 3 BHK",
+    "Sreeramam 2 BHK",
+    "Devapadmam 6 BHK",
+    "Devapadmam 3 BHK",
+    "Minnaram 2 BHK",
+    "Naarayaneeyam 2 BHK"
   ];
-  const VILLA_PRICES = ["19,500", "25,000", "8,500", "6,500", "3,500"];
+  const VILLA_PRICES = ["15,000", "12,000", "9,000", "6,500", "25,000", "8,500", "7,500", "3,000"];
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -138,7 +141,7 @@ export function OfferShowcaseSection() {
                 <motion.img 
                   key={emblemIndex}
                   src={EMBLEM_IMAGES[emblemIndex]} 
-                  alt="Devapadmam Emblem"
+                  alt="Sreeramam Heritage Emblem"
                   className="w-full h-full object-contain mix-blend-multiply drop-shadow-[0_4px_8px_rgba(0,0,0,0.15)] dark:mix-blend-lighten dark:invert"
                   initial={{ opacity: 0, scale: 0.9, filter: "blur(4px)" }}
                   animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
@@ -258,7 +261,7 @@ export function OfferShowcaseSection() {
                 <motion.img 
                   key={emblemIndex}
                   src={EMBLEM_IMAGES[emblemIndex]} 
-                  alt="Devapadmam Emblem"
+                  alt="Sreeramam Heritage Emblem"
                   className="w-full h-full object-contain mix-blend-multiply drop-shadow-[0_8px_16px_rgba(0,0,0,0.1)] dark:mix-blend-lighten dark:invert"
                   initial={{ opacity: 0, scale: 0.9, filter: "blur(4px)" }}
                   animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
@@ -279,7 +282,7 @@ export function OfferShowcaseSection() {
                 duration={0.5}
                 className="font-serif text-[30px] min-[380px]:text-[34px] sm:text-5xl md:text-6xl font-black tracking-tight text-zinc-900 dark:text-white uppercase leading-none drop-shadow-sm whitespace-nowrap"
               >
-                DEVAPADMAM
+                SREERAMAM
               </TextAnimate>
             </div>
 
@@ -295,7 +298,7 @@ export function OfferShowcaseSection() {
             {/* Direct Booking Guarantee Tag */}
             <div className="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/95 dark:bg-zinc-900/95 border border-zinc-200 dark:border-zinc-800 shadow-sm text-[10px] min-[380px]:text-[11px] font-semibold text-zinc-700 dark:text-zinc-300 max-w-full">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse shrink-0" />
-              <span className="whitespace-nowrap">Direct Rate: ₹25,000/night</span>
+              <span className="whitespace-nowrap">Direct Rate: ₹{VILLA_PRICES[nameIndex]}/night</span>
               <span className="text-zinc-300 dark:text-zinc-700">•</span>
               <span className="text-emerald-600 dark:text-emerald-400 font-bold whitespace-nowrap">0% Added Markups</span>
             </div>

@@ -12,9 +12,13 @@ interface Category {
 
 const CATEGORIES: Category[] = [
   { id: "all", label: "All Stays", icon: Home, badge: "Direct Rates" },
-  { id: "6bhk", label: "6 BHK Mansion", icon: Crown, badge: "₹25,000" },
-  { id: "3bhk", label: "3 BHK First Floor", icon: Sparkles, badge: "₹8,500" },
-  { id: "minnaaram", label: "Minnaaram Cottage", icon: Trees, badge: "₹5,500" },
+  { id: "sreeramam-5bhk", label: "Sreeramam 5 BHK", icon: Crown, badge: "₹15,000" },
+  { id: "sreeramam-4bhk", label: "Sreeramam 4 BHK", icon: Sparkles, badge: "₹12,000" },
+  { id: "sreeramam-3bhk", label: "Sreeramam 3 BHK", icon: Sparkles, badge: "₹9,000" },
+  { id: "sreeramam-2bhk", label: "Sreeramam 2 BHK", icon: Trees, badge: "₹6,500" },
+  { id: "6bhk", label: "Devapadmam 6 BHK", icon: Crown, badge: "₹25,000" },
+  { id: "3bhk", label: "Devapadmam 3 BHK", icon: Sparkles, badge: "₹8,500" },
+  { id: "minnaaram", label: "Minnaaram Cottage", icon: Trees, badge: "₹7,500" },
   { id: "naarayaneeyam", label: "Naarayaneeyam 2BHK", icon: Sparkles, badge: "₹3,000" },
 ];
 

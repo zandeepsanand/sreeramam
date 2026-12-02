@@ -16,7 +16,7 @@ export function AirbnbOfferModal({ isOpen: externalIsOpen, onClose: externalOnCl
   useEffect(() => {
     // Show automatically after 1.5s on first visit if not explicitly dismissed
     const timer = setTimeout(() => {
-      const dismissed = sessionStorage.getItem("devapadmam_modal_dismissed");
+      const dismissed = sessionStorage.getItem("sreeramam_modal_dismissed");
       if (!dismissed && externalIsOpen === undefined) {
         setInternalIsOpen(true);
       }
@@ -27,7 +27,7 @@ export function AirbnbOfferModal({ isOpen: externalIsOpen, onClose: externalOnCl
   const show = externalIsOpen !== undefined ? externalIsOpen : internalIsOpen;
 
   const handleClose = () => {
-    sessionStorage.setItem("devapadmam_modal_dismissed", "true");
+    sessionStorage.setItem("sreeramam_modal_dismissed", "true");
     setInternalIsOpen(false);
     if (externalOnClose) externalOnClose();
   };
@@ -84,24 +84,24 @@ export function AirbnbOfferModal({ isOpen: externalIsOpen, onClose: externalOnCl
               </div>
               
               <h2 className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-zinc-900 dark:text-white leading-tight">
-                Save ₹4,500+ on Direct Booking
+                Save ₹3,000+ on Direct Booking
               </h2>
             </div>
 
             {/* Price Comparison Explanation Box */}
             <div className="bg-zinc-50 dark:bg-zinc-800/60 rounded-xl p-3 sm:p-3.5 border border-zinc-200 dark:border-zinc-700/60 space-y-1.5 text-left">
               <div className="flex items-center justify-between text-[11px] font-medium text-zinc-500 dark:text-zinc-400">
-                <span>Airbnb Listed Price:</span>
-                <span className="line-through text-red-500 font-semibold">₹29,500 / night</span>
+                <span>Airbnb Listed Price (5 BHK):</span>
+                <span className="line-through text-red-500 font-semibold">₹18,000 / night</span>
               </div>
               <div className="flex items-center justify-between text-xs sm:text-sm font-bold text-zinc-900 dark:text-white">
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" /> Direct Devapadmam Rate:
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" /> Direct Sreeramam Rate:
                 </span>
-                <span className="text-emerald-600 dark:text-emerald-400 font-serif text-base sm:text-lg">₹25,000 <span className="text-[10px] font-sans font-normal text-zinc-500">/ night</span></span>
+                <span className="text-emerald-600 dark:text-emerald-400 font-serif text-base sm:text-lg">₹15,000 <span className="text-[10px] font-sans font-normal text-zinc-500">/ night</span></span>
               </div>
               <p className="text-[10px] sm:text-[11px] text-zinc-500 dark:text-zinc-400 leading-relaxed pt-1 border-t border-zinc-200 dark:border-zinc-700/50">
-                Airbnb adds extra fees & commissions. Booking direct guarantees our true direct rate of <strong>₹25,000/night</strong> with <strong>0% extra platform markups</strong>.
+                Airbnb adds extra fees & commissions. Booking direct at <strong>Sreeramam Heritage Stay</strong> guarantees our true direct rate of <strong>₹15,000/night (5 BHK)</strong> — plus 4 BHK (₹12k), 3 BHK (₹9k) & 2 BHK (₹6,500) with <strong>0% extra markups</strong>.
               </p>
             </div>
 
@@ -111,7 +111,7 @@ export function AirbnbOfferModal({ isOpen: externalIsOpen, onClose: externalOnCl
                 onClick={handleClaim}
                 className="w-full py-2.5 sm:py-3 rounded-xl bg-gradient-to-r from-rose-500 via-pink-600 to-rose-600 text-white font-semibold text-sm tracking-wide shadow-md shadow-rose-500/25 hover:brightness-110 active:scale-[0.99] transition-all cursor-pointer flex items-center justify-center gap-2"
               >
-                <span>Claim ₹25,000 Direct Rate</span>
+                <span>Claim ₹15,000 Direct Rate</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
 

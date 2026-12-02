@@ -86,7 +86,7 @@ export function ExperienceTabs() {
             <span>Curated Heritage Experiences</span>
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-foreground">
-            The Devapadmam Sanctuary Standard
+            The Sreeramam Sanctuary Standard
           </h2>
           <p className="text-muted-foreground text-sm sm:text-base font-light leading-relaxed">
             More than just a luxurious vacation rental — immersion into authentic royal Kerala living, bespoke dining, and peaceful nature.
