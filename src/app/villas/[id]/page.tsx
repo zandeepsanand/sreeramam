@@ -158,11 +158,20 @@ export default async function VillaDetailPage({
     <div className="min-h-screen flex flex-col bg-background font-sans">
       <StructuredData
         {...(isSreeramam
-          ? { url: `https://sreeramam.vercel.app/villas/${villa.id}` }
+          ? {
+              identifier: `sreeramam-heritage-stay-${villa.id}`,
+              url: `https://sreeramam.vercel.app/villas/${villa.id}`,
+              occupancy: villa.maxGuests || 10,
+            }
           : {
+              identifier: `heritage-villa-${villa.id}`,
               name: villa.name,
               description: villa.description,
               url: `https://sreeramam.vercel.app/villas/${villa.id}`,
+              image: gallery.slice(0, 8).map((img) =>
+                img.startsWith("http") ? img : `https://sreeramam.vercel.app${img}`
+              ),
+              occupancy: villa.maxGuests,
               priceRange: `₹${villa.pricePerNight.toLocaleString("en-IN")}`,
               ratingValue: String(villa.rating || "5.0"),
               reviewCount: String(villa.reviewsCount || "20"),
