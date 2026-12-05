@@ -162,6 +162,9 @@ export default async function VillaDetailPage({
               identifier: `sreeramam-heritage-stay-${villa.id}`,
               url: `https://sreeramam.vercel.app/villas/${villa.id}`,
               occupancy: villa.maxGuests || 10,
+              numberOfBedrooms: villa.bedrooms || 5,
+              numberOfBathroomsTotal: villa.baths || 5,
+              numberOfBeds: villa.beds || 5,
             }
           : {
               identifier: `heritage-villa-${villa.id}`,
@@ -172,6 +175,9 @@ export default async function VillaDetailPage({
                 img.startsWith("http") ? img : `https://sreeramam.vercel.app${img}`
               ),
               occupancy: villa.maxGuests,
+              numberOfBedrooms: villa.bedrooms,
+              numberOfBathroomsTotal: villa.baths,
+              numberOfBeds: villa.beds,
               priceRange: `₹${villa.pricePerNight.toLocaleString("en-IN")}`,
               ratingValue: String(villa.rating || "5.0"),
               reviewCount: String(villa.reviewsCount || "20"),

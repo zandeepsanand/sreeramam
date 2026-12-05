@@ -7,6 +7,9 @@ interface StructuredDataProps {
   image?: string[];
   priceRange?: string;
   occupancy?: number;
+  numberOfBedrooms?: number;
+  numberOfBathroomsTotal?: number;
+  numberOfBeds?: number;
   additionalType?: string;
   ratingValue?: string;
   reviewCount?: string;
@@ -43,10 +46,19 @@ export function StructuredData({
   image = DEFAULT_IMAGES,
   priceRange = "₹6,500 - ₹15,000",
   occupancy = 10,
+  numberOfBedrooms = 5,
+  numberOfBathroomsTotal = 5,
+  numberOfBeds = 5,
   additionalType = "Villa",
   ratingValue = "5.0",
   reviewCount = "20",
 }: StructuredDataProps) {
+  const amenityFeature = DEFAULT_AMENITIES.map((amenity) => ({
+    "@type": "LocationFeatureSpecification",
+    name: amenity,
+    value: true,
+  }));
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": ["LodgingBusiness", "VacationRental"],
@@ -60,10 +72,21 @@ export function StructuredData({
     priceRange,
     containsPlace: {
       "@type": "Accommodation",
+      additionalType: "EntirePlace",
+      numberOfBedrooms,
+      numberOfBathroomsTotal,
+      bed: [
+        {
+          "@type": "BedDetails",
+          numberOfBeds,
+          typeOfBed: "King",
+        },
+      ],
       occupancy: {
         "@type": "QuantitativeValue",
         value: occupancy,
       },
+      amenityFeature,
     },
     address: {
       "@type": "PostalAddress",
@@ -79,11 +102,7 @@ export function StructuredData({
       latitude: 8.5241,
       longitude: 76.8996,
     },
-    amenityFeature: DEFAULT_AMENITIES.map((amenity) => ({
-      "@type": "LocationFeatureSpecification",
-      name: amenity,
-      value: true,
-    })),
+    amenityFeature,
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue,
@@ -92,6 +111,7 @@ export function StructuredData({
     review: [
       {
         "@type": "Review",
+        datePublished: "2026-11-15",
         author: {
           "@type": "Person",
           name: "Ankit Goel",
