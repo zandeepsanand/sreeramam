@@ -8,6 +8,7 @@ import { ExperienceTabs } from "@/components/ExperienceTabs";
 import { ReviewsCarousel } from "@/components/ReviewsCarousel";
 import { AirbnbOfferModal } from "@/components/AirbnbOfferModal";
 import { LocationContactSection } from "@/components/LocationContactSection";
+import { FaqSection } from "@/components/FaqSection";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { Footer } from "@/components/Footer";
 import { LUXURY_VILLAS, VillaData } from "@/lib/villasData";
@@ -109,6 +110,9 @@ export default async function Home() {
 
           {/* Location, Google Map & WhatsApp Contact Section */}
           <LocationContactSection />
+
+          {/* Frequently Asked Questions (GEO & AI Search) */}
+          <FaqSection />
 
         </main>
         {/* 3. Hero Carousel */}

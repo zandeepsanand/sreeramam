@@ -8,6 +8,7 @@ import { VillaGallerySection } from "@/components/VillaGallerySection";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { StructuredData } from "@/components/StructuredData";
+import { FaqSection } from "@/components/FaqSection";
 import { getVillaById, LUXURY_VILLAS } from "@/lib/villasData";
 
 export const dynamic = "force-dynamic";
@@ -383,6 +384,8 @@ export default async function VillaDetailPage({
         </div>
 
       </main>
+
+      <FaqSection />
 
       <Footer />
     </div>
