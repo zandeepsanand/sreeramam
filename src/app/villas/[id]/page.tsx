@@ -1,14 +1,57 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Star, Users, MapPin, ChevronLeft, Wifi, Car, Tv, Wind, Coffee, Key, Medal, CalendarCheck, Home, Sparkles, Utensils, Sun, Shirt, Waves } from "lucide-react";
+import { Star, Users, MapPin, ChevronLeft, Wifi, Car, Tv, Wind, Coffee, Key, Medal, CalendarCheck, Home, Sparkles, Utensils, Sun, Shirt, Waves, ShoppingBag, Plane, Building2 } from "lucide-react";
 import { eachDayOfInterval, subDays } from "date-fns";
 import { BookingWidget } from "@/components/BookingWidget";
 import { VillaGallerySection } from "@/components/VillaGallerySection";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { StructuredData } from "@/components/StructuredData";
 import { getVillaById, LUXURY_VILLAS } from "@/lib/villasData";
 
 export const dynamic = "force-dynamic";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const villa = getVillaById(id) || LUXURY_VILLAS[0];
+  const isSreeramam = villa.id === "5" || villa.name.toLowerCase().includes("sreeramam");
+
+  const title = isSreeramam
+    ? "Sreeramam Heritage Stay | Heritage Homestay near Lulu Mall Trivandrum"
+    : `${villa.name} | Heritage Stay in Thiruvananthapuram`;
+  const description = isSreeramam
+    ? "Book Sreeramam Heritage Stay — a Luxury Villa in Anayara, Oruvathilkotta and Heritage Stay in Thiruvananthapuram (5 BHK, 4 BHK, 3 BHK & 2 BHK) near Lulu Mall Trivandrum."
+    : villa.description;
+  const url = `https://sreeraamam.vercel.app/villas/${villa.id}`;
+
+  return {
+    title,
+    description,
+    alternates: {
+      canonical: `/villas/${villa.id}`,
+    },
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: "Sreeramam Heritage Stay",
+      type: "website",
+      images: [
+        {
+          url: villa.featuredImage,
+          width: 1200,
+          height: 630,
+          alt: title,
+        },
+      ],
+    },
+  };
+}
 
 // Server-side iCal Parser
 async function fetchBookedDates(icalUrl: string): Promise<string[]> {
@@ -109,8 +152,22 @@ export default async function VillaDetailPage({
     ? villa.galleryImages
     : LUXURY_VILLAS[0].galleryImages;
 
+  const isSreeramam = villa.id === "5" || villa.name.toLowerCase().includes("sreeramam");
+
   return (
     <div className="min-h-screen flex flex-col bg-background font-sans">
+      <StructuredData
+        {...(isSreeramam
+          ? { url: `https://sreeraamam.vercel.app/villas/${villa.id}` }
+          : {
+              name: villa.name,
+              description: villa.description,
+              url: `https://sreeraamam.vercel.app/villas/${villa.id}`,
+              priceRange: `₹${villa.pricePerNight.toLocaleString("en-IN")}`,
+              ratingValue: String(villa.rating || "5.0"),
+              reviewCount: String(villa.reviewsCount || "20"),
+            })}
+      />
       <Navbar />
 
       <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 md:pt-32 pb-20 w-full space-y-8">
@@ -213,7 +270,16 @@ export default async function VillaDetailPage({
 
             {/* Property Story Description */}
             <div className="pb-8 border-b border-border/80 space-y-4">
-              <h2 className="font-serif text-2xl font-bold text-foreground">About this stay</h2>
+              <h2 className="font-serif text-2xl font-bold text-foreground">
+                {isSreeramam
+                  ? "About Sreeramam Heritage Stay in Thiruvananthapuram"
+                  : "About this stay"}
+              </h2>
+              {isSreeramam && (
+                <p className="text-xs font-semibold uppercase tracking-wider text-gold">
+                  Luxury Villa in Anayara, Oruvathilkotta • Heritage Homestay near Lulu Mall Trivandrum
+                </p>
+              )}
               <p className="text-sm leading-relaxed text-muted-foreground whitespace-pre-line font-light">
                 {villa.description}
               </p>
@@ -247,6 +313,41 @@ export default async function VillaDetailPage({
                 <div className="p-4 rounded-xl bg-card border border-border/60 flex items-center gap-3 text-sm font-medium text-foreground">
                   <Sparkles className="w-5 h-5 text-gold shrink-0" />
                   <span>Heritage Lotus Pond & Gardens</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Location & Nearby Landmarks */}
+            <div className="pt-8 border-t border-border/80 space-y-5">
+              <div>
+                <h2 className="font-serif text-2xl font-bold text-foreground">
+                  Location &amp; Nearby Landmarks
+                </h2>
+                <p className="text-xs text-muted-foreground mt-1">
+                  Sreeramam Devapadmam compound, Ammaveeduthoppu, Oruvathilkotta, near Lulu Mall, Anayara, P.O, Thiruvananthapuram, Kerala 695029
+                </p>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="p-4 rounded-xl bg-card border border-border/60 flex items-start gap-3">
+                  <ShoppingBag className="w-5 h-5 text-gold shrink-0 mt-0.5" />
+                  <div>
+                    <div className="text-sm font-semibold text-foreground">Lulu Mall Thiruvananthapuram</div>
+                    <div className="text-xs text-muted-foreground mt-0.5">~1.2 km • 4 min drive</div>
+                  </div>
+                </div>
+                <div className="p-4 rounded-xl bg-card border border-border/60 flex items-start gap-3">
+                  <Plane className="w-5 h-5 text-gold shrink-0 mt-0.5" />
+                  <div>
+                    <div className="text-sm font-semibold text-foreground">Trivandrum International Airport</div>
+                    <div className="text-xs text-muted-foreground mt-0.5">~4.5 km • 10–12 min drive</div>
+                  </div>
+                </div>
+                <div className="p-4 rounded-xl bg-card border border-border/60 flex items-start gap-3">
+                  <Building2 className="w-5 h-5 text-gold shrink-0 mt-0.5" />
+                  <div>
+                    <div className="text-sm font-semibold text-foreground">Technopark / Kazhakkoottam</div>
+                    <div className="text-xs text-muted-foreground mt-0.5">~8.5 km • 15–18 min drive</div>
+                  </div>
                 </div>
               </div>
             </div>

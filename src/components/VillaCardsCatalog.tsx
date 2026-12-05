@@ -55,11 +55,14 @@ export function VillaCardsCatalog({ initialVillas }: VillaCardsCatalogProps) {
         <div className="space-y-3">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/15 text-gold font-bold text-xs uppercase tracking-widest border border-gold/30">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Airbnb-Inspired Heritage Collection</span>
+            <span>Heritage Stay in Thiruvananthapuram</span>
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
-            Curated Royal Stays. Unmatched Luxury.
+            Luxury Villa in Anayara, Oruvathilkotta
           </h2>
+          <p className="text-sm text-muted-foreground max-w-2xl">
+            Discover our flagship Heritage Homestay near Lulu Mall Trivandrum — offering flexible 5 BHK, 4 BHK, 3 BHK &amp; 2 BHK stays with direct booking rates.
+          </p>
         </div>
 
         {/* Dynamic Live Capacity Status Indicator */}

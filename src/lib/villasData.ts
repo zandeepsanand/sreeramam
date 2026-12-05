@@ -191,7 +191,7 @@ export const LUXURY_VILLAS: VillaData[] = [
     bedrooms: 5,
     beds: 7,
     baths: 5,
-    description: "Welcome to Sreeramam, an exceptional heritage retreat offering bespoke flexibility from 2 BHK to a grand 5 BHK estate in Thiruvananthapuram. Built with traditional Kerala elegance and luxurious modern touches, Sreeramam provides serene verandas, premium air-conditioned suites, high-speed Wi-Fi, fully equipped kitchen, and lush surroundings. Available in 5 BHK (₹15,000/night), 4 BHK (₹12,000/night), 3 BHK (₹9,000/night), and 2 BHK (₹6,500/night) configurations.",
+    description: "Welcome to Sreeramam Heritage Stay — a premier Heritage Stay in Thiruvananthapuram and Luxury Villa in Anayara, Oruvathilkotta. Designed as a peaceful Heritage Homestay near Lulu Mall Trivandrum, Sreeramam offers bespoke flexibility from an intimate 2 BHK to a grand 5 BHK estate with traditional Kerala woodwork, serene verandas, air-conditioned suites, high-speed Wi-Fi, equipped kitchen, and lush surroundings. Available in 5 BHK (₹15,000/night), 4 BHK (₹12,000/night), 3 BHK (₹9,000/night), and 2 BHK (₹6,500/night) configurations.",
     featuredImage: "/images/sreeramam5bhk/sree1.jpeg",
     galleryImages: SREERAMAM_ALL_IMAGES,
     icalUrl: "https://www.airbnb.com/calendar/ical/1808143033662695843.ics?t=b0106d0f91e843daa4bad2be5eca5a31&locale=en-GB",

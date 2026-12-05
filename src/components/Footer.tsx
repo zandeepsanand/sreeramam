@@ -95,7 +95,12 @@ export function Footer() {
             <div className="space-y-3 text-xs text-white/70">
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-amber-300 shrink-0 mt-0.5" />
-                <span>Sreeramam & Devapadmam, Near Lulu Mall, Thiruvananthapuram, Kerala, India</span>
+                <div className="space-y-0.5 leading-relaxed">
+                  <div className="font-semibold text-white">Sreeramam Heritage Stay</div>
+                  <div>
+                    Sreeramam Devapadmam compound, Ammaveeduthoppu, Oruvathilkotta, near Lulu Mall, Anayara, P.O, Thiruvananthapuram, Kerala 695029
+                  </div>
+                </div>
               </div>
               <div className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-amber-300 shrink-0" />

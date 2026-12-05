@@ -2,13 +2,7 @@ import type { MetadataRoute } from "next";
 import { LUXURY_VILLAS } from "@/lib/villasData";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL ||
-    (process.env.VERCEL_PROJECT_PRODUCTION_URL
-      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : process.env.VERCEL_URL
-      ? `https://${process.env.VERCEL_URL}`
-      : "https://devapadmam.com");
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sreeraamam.vercel.app";
 
   const now = new Date();
 
