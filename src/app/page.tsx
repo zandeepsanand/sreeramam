@@ -1,4 +1,5 @@
 
+import type { Metadata } from "next";
 import { VillaCardsCatalog } from "@/components/VillaCardsCatalog";
 import { HeroCarousel } from "@/components/HeroCarousel";
 import { OfferShowcaseSection } from "@/components/OfferShowcaseSection";
@@ -16,6 +17,20 @@ import { Sparkles, ShieldCheck, Award, MapPin, Star, Calendar, RefreshCw, PhoneC
 import { Navbar } from "@/components/Navbar";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "Sreeramam Heritage Stay | Heritage Stay in Thiruvananthapuram",
+  description:
+    "Book Sreeramam Heritage Stay, a luxury 5BHK & 2BHK heritage villa in Oruvathilkotta, Anayara near Lulu Mall, Thiruvananthapuram. Direct rates & free parking.",
+  openGraph: {
+    title: "Sreeramam Heritage Stay | Heritage Stay in Thiruvananthapuram",
+    description:
+      "Book Sreeramam Heritage Stay, a luxury 5BHK & 2BHK heritage villa in Oruvathilkotta, Anayara near Lulu Mall, Thiruvananthapuram. Direct rates & free parking.",
+    url: "https://sreeramam.vercel.app",
+    siteName: "Sreeramam Heritage Stay",
+    type: "website",
+  },
+};
 
 export default async function Home() {
   let displayVillas: VillaData[] = [...LUXURY_VILLAS];

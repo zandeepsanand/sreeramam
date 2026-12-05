@@ -13,11 +13,11 @@ export const metadata: Metadata = {
   },
   title: "Sreeramam Heritage Stay | Heritage Stay in Thiruvananthapuram",
   description:
-    "Sreeramam Heritage Stay is a luxury villa in Anayara, Oruvathilkotta and heritage homestay near Lulu Mall Trivandrum. Book 5 BHK, 4 BHK, 3 BHK & 2 BHK direct with 0% platform fees.",
+    "Book Sreeramam Heritage Stay, a luxury 5BHK & 2BHK heritage villa in Oruvathilkotta, Anayara near Lulu Mall, Thiruvananthapuram. Direct rates & free parking.",
   openGraph: {
     title: "Sreeramam Heritage Stay | Heritage Stay in Thiruvananthapuram",
     description:
-      "Luxury Villa in Anayara, Oruvathilkotta — Heritage Homestay near Lulu Mall Trivandrum with 5 BHK, 4 BHK, 3 BHK & 2 BHK direct booking rates.",
+      "Book Sreeramam Heritage Stay, a luxury 5BHK & 2BHK heritage villa in Oruvathilkotta, Anayara near Lulu Mall, Thiruvananthapuram. Direct rates & free parking.",
     url: "https://sreeramam.vercel.app",
     siteName: "Sreeramam Heritage Stay",
     type: "website",

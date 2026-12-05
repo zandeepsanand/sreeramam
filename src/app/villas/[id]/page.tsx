@@ -13,6 +13,20 @@ import { getVillaById, LUXURY_VILLAS } from "@/lib/villasData";
 
 export const dynamic = "force-dynamic";
 
+function normalizeMetaDescription(raw: string): string {
+  const suffix = " Book direct in Thiruvananthapuram near Lulu Mall with 0% platform fees.";
+  let text = raw.replace(/\s+/g, " ").trim();
+  if (text.length < 120) {
+    text = `${text}${suffix}`;
+  }
+  if (text.length > 155) {
+    const sliced = text.slice(0, 152);
+    const lastSpace = sliced.lastIndexOf(" ");
+    text = `${(lastSpace > 115 ? sliced.slice(0, lastSpace) : sliced).trimEnd()}...`;
+  }
+  return text;
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -26,8 +40,8 @@ export async function generateMetadata({
     ? "Sreeramam Heritage Stay | Heritage Homestay near Lulu Mall Trivandrum"
     : `${villa.name} | Heritage Stay in Thiruvananthapuram`;
   const description = isSreeramam
-    ? "Book Sreeramam Heritage Stay — a Luxury Villa in Anayara, Oruvathilkotta and Heritage Stay in Thiruvananthapuram (5 BHK, 4 BHK, 3 BHK & 2 BHK) near Lulu Mall Trivandrum."
-    : villa.description;
+    ? "Stay at Sreeramam Heritage Stay near Lulu Mall, Trivandrum. Spacious 2BHK to 5BHK AC heritage villa in Anayara with Wi-Fi, kitchen & private parking."
+    : normalizeMetaDescription(villa.description);
   const url = `https://sreeramam.vercel.app/villas/${villa.id}`;
 
   return {
