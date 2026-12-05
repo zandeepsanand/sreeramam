@@ -4,7 +4,7 @@ import "./globals.css";
 import { SearchFilterProvider } from "@/context/SearchFilterContext";
 import { StructuredData } from "@/components/StructuredData";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sreeraamam.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sreeramam.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Sreeramam Heritage Stay | Heritage Stay in Thiruvananthapuram",
     description:
       "Luxury Villa in Anayara, Oruvathilkotta — Heritage Homestay near Lulu Mall Trivandrum with 5 BHK, 4 BHK, 3 BHK & 2 BHK direct booking rates.",
-    url: "https://sreeraamam.vercel.app",
+    url: "https://sreeramam.vercel.app",
     siteName: "Sreeramam Heritage Stay",
     type: "website",
     images: [

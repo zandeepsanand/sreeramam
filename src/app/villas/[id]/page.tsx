@@ -27,7 +27,7 @@ export async function generateMetadata({
   const description = isSreeramam
     ? "Book Sreeramam Heritage Stay — a Luxury Villa in Anayara, Oruvathilkotta and Heritage Stay in Thiruvananthapuram (5 BHK, 4 BHK, 3 BHK & 2 BHK) near Lulu Mall Trivandrum."
     : villa.description;
-  const url = `https://sreeraamam.vercel.app/villas/${villa.id}`;
+  const url = `https://sreeramam.vercel.app/villas/${villa.id}`;
 
   return {
     title,
@@ -158,11 +158,11 @@ export default async function VillaDetailPage({
     <div className="min-h-screen flex flex-col bg-background font-sans">
       <StructuredData
         {...(isSreeramam
-          ? { url: `https://sreeraamam.vercel.app/villas/${villa.id}` }
+          ? { url: `https://sreeramam.vercel.app/villas/${villa.id}` }
           : {
               name: villa.name,
               description: villa.description,
-              url: `https://sreeraamam.vercel.app/villas/${villa.id}`,
+              url: `https://sreeramam.vercel.app/villas/${villa.id}`,
               priceRange: `₹${villa.pricePerNight.toLocaleString("en-IN")}`,
               ratingValue: String(villa.rating || "5.0"),
               reviewCount: String(villa.reviewsCount || "20"),

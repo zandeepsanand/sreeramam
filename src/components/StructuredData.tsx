@@ -23,9 +23,9 @@ const DEFAULT_AMENITIES = [
 export function StructuredData({
   name = "Sreeramam Heritage Stay",
   description = "Luxury heritage stay and homestay villa in Oruvathilkotta, Anayara, near Lulu Mall, Thiruvananthapuram, Kerala.",
-  url = "https://sreeraamam.vercel.app",
+  url = "https://sreeramam.vercel.app",
   telephone = "+918606783324",
-  image = ["https://sreeraamam.vercel.app/images/sreeramam5bhk/sree1.jpeg"],
+  image = ["https://sreeramam.vercel.app/images/sreeramam5bhk/sree1.jpeg"],
   priceRange = "₹6,500 - ₹15,000",
   ratingValue = "5.0",
   reviewCount = "20",
